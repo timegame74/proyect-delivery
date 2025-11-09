@@ -1,0 +1,16 @@
+// Carga un componente HTML dentro de un contenedor por ID
+async function loadComponent(elementId, filePath) {
+    try {
+        const response = await fetch(filePath);
+        const html = await response.text();
+        document.getElementById(elementId).innerHTML = html;
+    } catch (error) {
+        console.error('Error al cargar componente:', error);
+    }
+}
+
+// Carga header y footer automáticamente
+document.addEventListener("DOMContentLoaded", function() {
+    loadComponent("header-placeholder", "components/header.html");
+    loadComponent("footer-placeholder", "components/footer.html");
+});

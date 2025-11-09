@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Estructurado | PedidosYa</title>
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+        /* ESTILOS ESPECÍFICOS - ANÁLISIS ESTRUCTURADO */
+        .menu-analisis {
+            background: linear-gradient(135deg, #EA1D2C, #FF3B5C);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .menu-analisis h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .botones-menu {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-menu {
+            background-color: white;
+            color: #EA1D2C;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-menu:hover {
+            background-color: #f7f7f7;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* --- Secciones de contenido --- */
+        section {
+            padding: 100px 20px;
+            text-align: justify;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2E2E2E;
+        }
+
+        section h3 {
+            color: #EA1D2C;
+            margin-top: 50px;
+        }
+
+        section ul {
+            padding-left: 0;
+            margin-top: 20px;
+        }
+
+        section li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        /* --- Contenedores de imágenes (diagramas) --- */
+        .placeholder {
+            background-color: #f9f9f9;
+            margin: 40px 0;
+            padding: 100px 20px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .placeholder p {
+            color: #999;
+            font-size: 1.2em;
+        }
+
+        /* --- Fondo gris suave para segunda parte --- */
+        #modelo-comportamiento {
+            background-color: #F9FAFB;
+        }
+
+        /* --- Botón final --- */
+        #final {
+            background: linear-gradient(135deg, #EA1D2C, #FF3B5C);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        #final h2 {
+            font-size: 3em;
+            margin-bottom: 30px;
+        }
+
+        #final button {
+            background-color: #FFFFFF;
+            color: #EA1D2C;
+        }
+
+        #final button:hover {
+            background-color: #f7f7f7;
+            color: #C91826;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <a href="index.html">
+                <img src="media/logo1.jpg" class="logo" alt="Logo PedidosYa">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="analisis.html" class="color-acento">Análisis Estructurado</a>
+                <a href="orientado.html">Orientado a Objetos</a>
+                <a href="marco.html">Marco Teórico</a>
+                <a href="video.html">Video</a>
+                <a href="contactos.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MENÚ DE SECCIONES -->
+    <div class="menu-analisis">
+        <h1>Análisis <span class="color-acento" style="color:white;">Estructurado</span></h1>
+        <div class="botones-menu">
+            <a href="#modelo-ambiental" class="btn-menu">Modelo Ambiental</a>
+            <a href="#modelo-comportamiento" class="btn-menu">Modelo de Comportamiento</a>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: MODELO AMBIENTAL -->
+    <section id="modelo-ambiental">
+        <div class="container" style="max-width: 1000px;">
+            <h2>Modelo <span class="color-acento">Ambiental</span></h2>
+            <p>
+                El modelo ambiental representa la interacción del sistema PedidosYa con las entidades externas.
+                Define los límites del sistema y las interfaces con clientes, restaurantes y repartidores, 
+                mostrando cómo fluye la información hacia y desde el sistema.
+            </p>
+
+            <h3>Diagrama de Contexto</h3>
+            <p>
+                Este diagrama ofrece una vista de alto nivel del sistema, evidenciando las relaciones con los 
+                actores externos sin detallar el procesamiento interno.
+            </p>
+
+            <div class="placeholder">
+                <img src="media/DC.png" alt="">
+            </div>
+
+            <h3>Componentes del Modelo Ambiental</h3>
+            <ul>
+                <li><strong>Cliente:</strong> Usuario que realiza pedidos a través de la aplicación.</li>
+                <li><strong>Restaurante:</strong> Establecimiento que recibe y prepara los pedidos.</li>
+                <li><strong>Repartidor:</strong> Persona encargada de la entrega al cliente.</li>
+                <li><strong>Administrador:</strong> Procesa las transacciones financieras de forma segura.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: MODELO DE COMPORTAMIENTO -->
+    <section id="modelo-comportamiento">
+        <div class="container" style="max-width: 1000px;">
+            <h2>Modelo de <span class="color-acento">Comportamiento</span></h2>
+            <p>
+                El modelo de comportamiento describe cómo el sistema responde a los eventos y estímulos externos. 
+                Permite visualizar el flujo de datos, las transformaciones y los procesos internos 
+                que ocurren en el sistema de PedidosYa.
+            </p>
+
+            <h3>Diagrama de Flujo de Datos (DFD) - Nivel 0</h3>
+            <p>
+                Este diagrama muestra los principales procesos del sistema y cómo los datos se transfieren 
+                entre procesos, almacenes de datos y entidades externas.
+            </p>
+
+            <div class="placeholder" style="border-color:#0000;">
+                <img src="media/lvlcero.png" alt="">
+            </div>
+
+            <h3>Procesos Principales</h3>
+            <ul>
+                <li><strong>1.0 Gestionar Pedido:</strong> Recepción y validación del pedido del cliente.</li>
+                <li><strong>2.0 Procesar Pago:</strong> Validación y confirmación del pago.</li>
+                <li><strong>3.0 Asignar Repartidor:</strong> Selección del repartidor disponible.</li>
+                <li><strong>4.0 Realizar Entrega:</strong> Seguimiento y confirmación de la entrega.</li>
+            </ul>
+
+            <h3>Diagrama de Flujo de Datos (DFD) - Nivel 1</h3>
+            <p>
+                Detalla el proceso "Gestionar Pedido" mostrando sus subprocesos internos con mayor precisión 
+                y los flujos de información asociados.
+            </p>
+
+            <div class="placeholder" style="border-color:#0000;">
+                <img src="media/lvluno.png" alt="">
+            </div>
+
+            <h3>Almacenes de Datos</h3>
+            <ul>
+                <li><strong>D1 - Pedidos:</strong> Base de datos de todos los pedidos realizados.</li>
+                <li><strong>D2 - Clientes:</strong> Información de usuarios registrados.</li>
+                <li><strong>D3 - Restaurantes:</strong> Catálogo de restaurantes y menús.</li>
+                <li><strong>D4 - Repartidores:</strong> Datos de repartidores y disponibilidad.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FINAL -->
+    <section id="final">
+        <h2>¿Necesitas más información?</h2>
+        <button onclick="window.location.href='#modelo-ambiental'">VOLVER AL INICIO</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 PedidosYa | Proyecto Académico</p>
+        </div>
+    </footer>
+</body>
+</html>

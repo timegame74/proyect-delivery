@@ -1,0 +1,383 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #2E2E2E;
+    background-color: #FFFFFF;
+    padding-top: 70px;
+}
+.placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen al contenedor sin deformarse */
+    border-radius: 15px; /* Igual que tu contenedor si quieres bordes redondeados */
+    display: block; /* Elimina espacios extra debajo de la imagen */
+}
+.image-placeholder {
+    background-color: #f9f9f9;
+    margin: 40px 0;
+    padding: 0px; /* Reducido de 100px a 20px */
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    overflow: hidden;
+    border: none;       /* elimina cualquier borde que quede */
+    outline: none;      /* elimina outline si existía */
+}
+
+.image-placeholder img {
+    width: 100%;
+    height: auto;
+    border: 3px solid #000; /* borde negro */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4); /* sombra adicional */
+    display: block;
+    margin: 0 auto;
+}
+
+.placeholder {
+    background-color: #f9f9f9;
+    margin: 40px 0;
+    padding: 100px 20px;
+    text-align: center;
+    border-radius: 15px;
+
+    /* NUEVAS PROPIEDADES */
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25); /* Sombra más marcada */
+}
+
+
+
+/* --- Tipografía general --- */
+h1 { font-size: 3.5em; font-weight: 700; }
+h2 { font-size: 2.8em; font-weight: 600; }
+h3 { font-size: 2em; font-weight: 600; }
+p, li { font-size: 1.15em; line-height: 1.7; color: #444; }
+
+ul { list-style: none; }
+
+.color-acento {
+    color: #EA1D2C;
+}
+
+/* =========================================
+   BOTONES
+   ========================================= */
+button {
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 14px 38px;
+    border-radius: 40px;
+    border: none;
+    background-color: #EA1D2C;
+    color: white;
+    box-shadow: 0 4px 15px rgba(234, 29, 44, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #C91826;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(234, 29, 44, 0.4);
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+   ========================================= */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+header {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+
+header a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #2E2E2E;
+    transition: color 0.3s ease;
+}
+
+header a:hover {
+    color: #EA1D2C;
+}
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+#hero {
+    height: 90vh;
+    background-image: url("media/logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+#hero h1 {
+    color: #FFFFFF;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    font-size: 4em;
+}
+
+#hero button {
+    margin-top: 25px;
+    font-size: 1.5em;
+}
+
+/* =========================================
+   SECCIONES GENERALES
+   ========================================= */
+section {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+#somos-proya .container,
+#contactos .container,
+#analisis .container,
+#orientado .container,
+#marco .container,
+#video .container {
+    text-align: center;
+}
+
+#somos-proya h2, 
+#contactos h2 {
+    color: #EA1D2C;
+}
+
+/* =========================================
+   IMÁGENES DE SECCIÓN
+   ========================================= */
+#somos-proya .img-container,
+#contactos .img-container {
+    background-image: url("media/contac.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   NUESTROS PROGRAMAS
+   ========================================= */
+#nuestros-programas {
+    background-color: #F9FAFB;
+    color: #333;
+    text-align: center;
+}
+
+#nuestros-programas h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+}
+
+#nuestros-programas p {
+    color: #757575;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+#nuestros-programas .programas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+#nuestros-programas .carta {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    max-width: 350px;
+    flex: 1;
+    min-width: 280px;
+}
+
+#nuestros-programas .carta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(234, 29, 44, 0.15);
+}
+
+#nuestros-programas .carta h3 {
+    color: #EA1D2C;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   CARACTERÍSTICAS
+   ========================================= */
+#caracteristicas {
+    background-color: white;
+}
+
+#caracteristicas .container {
+    text-align: left;
+}
+
+#caracteristicas ul {
+    margin-left: 100px;
+    padding: 0;
+}
+
+#caracteristicas li {
+    margin: 25px 0;
+    font-weight: 500;
+    font-size: 1.3em;
+}
+
+/* =========================================
+   SECCIÓN FINAL
+   ========================================= */
+#final {
+    background: linear-gradient(135deg, #EA1D2C, #FF3B5C);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#final h2 {
+    font-size: 4em;
+    margin-bottom: 30px;
+}
+
+#final button {
+    background-color: #FFFFFF;
+    color: #EA1D2C;
+}
+
+#final button:hover {
+    background-color: #f7f7f7;
+    color: #C91826;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    background-color: #1A1A1A;
+    color: #999;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================================
+   MEDIA QUERIES
+   ========================================= */
+@media (max-width: 850px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #somos-proya .container,
+    #contactos .container {
+        flex-direction: column;
+    }
+
+    #somos-proya .img-container,
+    #contactos .img-container {
+        width: 100%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+
+    #final h2 {
+        font-size: 9vw;
+    }
+
+    #final button {
+        font-size: 5vw;
+    }
+    /* VIDEOS */
+.video-section {
+    padding: 80px 20px; /* más aire arriba y abajo */
+    text-align: center;
+}
+
+.video-section .container {
+    max-width: 900px; /* ancho máximo */
+    margin: 0 auto;
+}
+
+.video-section .texto {
+    margin-bottom: 25px; /* espacio entre texto y video */
+}
+
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    height: 500px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}   
+}
